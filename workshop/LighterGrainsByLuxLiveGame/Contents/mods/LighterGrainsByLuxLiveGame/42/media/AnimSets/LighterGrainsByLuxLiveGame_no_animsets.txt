@@ -1,0 +1,1 @@
+Placeholder file so Project Zomboid Build 42 animation media scanning can enter this folder without logging a missing-directory error. Lighter grains By LuxLiveGame does not add custom animation sets.

@@ -27,6 +27,7 @@ Lowers the encumbrance of fresh grain sheaves from **`1.0`** to **`0.5`**, and d
 ## Compatibility & IDs
 
 - Built for Project Zomboid **Build 42**.
+- Safe to add mid-save.
 - Testing in progress — more details in the future.
 - **Workshop ID:** [`3855975173`](https://steamcommunity.com/sharedfiles/filedetails/?id=3855975173)
 - **Mod ID:** `LighterGrainsByLuxLiveGame`
@@ -64,6 +65,7 @@ Abbassa il peso dei covoni di grano freschi da **`1,0`** a **`0,5`**, e dei covo
 ### Compatibilità e ID
 
 - Realizzata per Project Zomboid **Build 42**.
+- Sicura da aggiungere a salvataggio già avviato.
 - Test in corso — maggiori dettagli in futuro.
 - **Workshop ID:** [`3855975173`](https://steamcommunity.com/sharedfiles/filedetails/?id=3855975173)
 - **Mod ID:** `LighterGrainsByLuxLiveGame`
