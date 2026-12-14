@@ -1,0 +1,8 @@
+name=Lighter grains By LuxLiveGame
+id=LighterGrainsByLuxLiveGame
+author=LuxLiveGame
+modversion=1.0.0
+versionMin=42.0
+poster=poster.png
+icon=icon.png
+description=Lowers fresh Barley, Rye, and Wheat sheaf weight from 1.0 to 0.5 and dried sheaves from 1.0 to 0.05 for more realistic grain storage without breaking balance.
