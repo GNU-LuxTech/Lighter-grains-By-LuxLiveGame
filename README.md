@@ -33,37 +33,6 @@ Lowers the encumbrance of fresh grain sheaves from **`1.0`** to **`0.5`**, and d
 
 ---
 
-## Repository Layout
-
-The Steam Workshop payload lives inside `workshop/LighterGrainsByLuxLiveGame/` so repository files (`README.md`, `LICENSE`, `.git/`, `.gitignore`) never sit inside `Contents/` and trigger Project Zomboid's Workshop validator errors.
-
-```text
-Lighter-grains-By-LuxLiveGame/
-├── .gitignore
-├── LICENSE
-├── README.md
-└── workshop/
-    └── LighterGrainsByLuxLiveGame/          # Copy this folder to %USERPROFILE%\Zomboid\Workshop\
-        ├── preview.png                    # Exact 256x256 PNG
-        ├── workshop.txt                   # Steam Workshop uploader metadata
-        └── Contents/
-            └── mods/
-                └── LighterGrainsByLuxLiveGame/
-                    └── 42/
-                        ├── mod.info
-                        ├── poster.png     # 256x256 PNG
-                        ├── icon.png       # 64x64 PNG
-                        └── media/
-                            └── lua/
-                                └── shared/
-                                    ├── LighterGrainsByLuxLiveGame.lua
-                                    └── Translate/
-                                        ├── EN/
-                                        │   └── Mod.json
-                                        └── IT/
-                                            └── Mod.json
-```
-
 ## Support and Bugs
 
 Open an issue on GitHub at [https://github.com/GNU-LuxTech/Lighter-grains-By-LuxLiveGame/issues](https://github.com/GNU-LuxTech/Lighter-grains-By-LuxLiveGame/issues).
